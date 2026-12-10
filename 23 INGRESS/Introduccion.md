@@ -1,0 +1,11 @@
+Que es un Ingress Controller?
+Es un recurso que nos permite acceder de forma externa a los servicios que hay dentro de K8s. Pero diran para eso utilizo los servicios, los servicios son una forma de llegar a los recursos que estan detras, es decir, a los pods. La diferencia con los **Ingress** es tener un recurso externo que puedo acceder bien por **IP o Nombre** y me van a llevar a los servicos que tengo dentro de K8s. Es otro recurso que se pone por encima.
+Vamos a ver cuantos tipos de Ingress Controller hay, es un recurso que viene de terceros, no va integrado dentro de K8s. Hay opensource y de pago.
+## Objetos Ingress
+Los **Ingress** tienen reglas, una de las caracteristicas de los ingress es que podemos colocar URL y lo va redirigir al servicio.
+# Ingress
+Lo que nos permite hacer ingress es gestinar los accesos desde el exterior del cluster hasta los servicios que hay dentro de K8s. Otra ventaja es que nos permite balancear la carga entre los distintos endpoints que tengamos dentro de nuestro K8s. Tambien vamos a disponer de una implementacion de https. Ingress es un componente que va por el protocolo http, https. Son servicios que estan enfocados a aplicaciones web, aplicaciones frontales.
+## Como funciona
+Tenemos un cluster con un servico y un cliente se quiere conectar a ese servicio de una manera sencilla, lo que tenemos es un Objeto Ingress, es un API Object dentro de K8s y que se va realacionar con el cliente por un canal http o https y va relacionarse con el servicio, es decir, lo que va hacer este cliente sera invocar al Objeto Ingress que se encargara de conectar con el servicio.
+Una de las diferencias mas importantes es que no forma parte del core de K8s, no vienen integrados en el cluster, porque los objetos ingress estan muy relacionados o asociados a la infraestructura en la que estamos manejando el cluster y a partir de ese momento hay distintas implementaciones de un objeto ingress.
+Debemos instalar un controller, lista [Ingress Controller](https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/) 

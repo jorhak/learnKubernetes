@@ -1,0 +1,1 @@
+No todos los ingress controller ofrecen las mismas posibilidades o caracteristicas, pero si que hay unas opciones comunes que tienen todos.

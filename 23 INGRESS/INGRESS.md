@@ -1,0 +1,8 @@
+# [[Introduccion]]
+# [[Activar controlador Ingress Nginx en minikube]]
+# [[Opciones de los Ingress]]
+# [[Ejemplo con un servicio]]
+# [[Ejemplo con varios hosts virtuales]]
+# [[Nginx Controller presentacion]]
+# [[Repaso opciones de instalacion]]
+# [[Instalar Nginx en un cluster bare metal (Kubeadm)]]
